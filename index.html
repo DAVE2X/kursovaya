@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homestuck:Sburb</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="start-screen">
+        <h1>Homestuck:Sburb</h1>
+        <p>Введите имя персонажа и выберите начальную локацию.</p>
+        <form id="startForm">
+            <label for="name">Имя персонажа</label>
+            <input type="text" id="name" placeholder="Джон" required>
+            <label for="startLocation">Начальная локация</label>
+            <select id="startLocation">
+                <option value="home">Дом</option>
+                <option value="street">Улица</option>
+                <option value="prospit">Проспит</option>
+                <option value="dreambubble">Пузырь сна</option>
+            </select>
+            <button type="submit">Начать игру</button>
+        </form>
+        <div class="start-actions">
+            <button id="loadButton" type="button">Загрузить сохранение</button>
+            <p id="saveHint"></p>
+        </div>
+    </div>
+
+    <div class="game hidden">
+        <div class="top-panel">
+            <div class="status-panel">
+                <h2 id="playerName"></h2>
+                <p id="healthStatus"></p>
+                <p id="levelStatus"></p>
+                <p id="xpStatus"></p>
+                <p id="inventoryStatus"></p>
+            </div>
+            <div class="action-buttons">
+                <button id="saveGame">Сохранить игру</button>
+                <button id="loadGame">Загрузить игру</button>
+                <button id="helpButton">Помощь</button>
+            </div>
+        </div>
+
+        <div class="content-grid">
+            <section class="panel location-panel">
+                <h3>Текущая локация</h3>
+                <p id="locationName"></p>
+                <p id="locationDescription"></p>
+                <p id="locationExits"></p>
+                <p id="locationItems"></p>
+                <p id="locationNpcs"></p>
+            </section>
+
+            <section class="panel history-panel">
+                <h3>История выборов</h3>
+                <ul id="historyList"></ul>
+            </section>
+
+            <section class="panel output-panel">
+                <h3>Сюжет</h3>
+                <div id="output" class="output-area"></div>
+            </section>
+
+            <section class="panel command-panel">
+                <h3>Команды</h3>
+                <input type="text" id="commandInput" placeholder="Например, идти улица, взять компьютер, поговорить с папой">
+                <button id="sendCommand">Отправить</button>
+            </section>
+        </div>
+    </div>
+
+    <script src="./index.js"></script>
+</body>
+</html>

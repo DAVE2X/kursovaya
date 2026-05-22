@@ -1,0 +1,42 @@
+{
+    "broStrider": {
+        "id": "broStrider",
+        "name": "Бро страйдер",
+        "health": 70,
+        "strength": 10,
+        "rewardXp": 40,
+        "loot": ["sword"]
+    },
+    "condescension": {
+        "id": "Condescension",
+        "name": "Её снисходительность",
+        "health": 100,
+        "strength": 10,
+        "rewardXp": 100,
+        "loot": ["potion", "potion", "potion", "spear"]
+    },
+        "lordEnglish": {
+        "id": "lordEnglish",
+        "name": "Лорд Инглиш",
+        "health": 100,
+        "strength": 10,
+        "rewardXp": 40,
+        "loot": ["potion"]
+    },
+        "jackNoir": {
+        "id": "jackNoir",
+        "name": "Джек Нуар",
+        "health": 30,
+        "strength": 8,
+        "rewardXp": 40,
+        "loot": ["potion"]
+        },
+    "dadBoss": {
+        "id": "dadBoss",
+        "name": "Папа",
+        "health": 150,
+        "strength": 18,
+        "rewardXp": 200,
+        "loot": ["potion", "potion"]
+    }
+    }

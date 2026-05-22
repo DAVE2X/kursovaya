@@ -1,0 +1,259 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    margin: 0;
+    padding: 20px;
+    background: #eef2f7;
+    color: #222;
+    transition: background-image 0.5s ease;
+}
+
+body.home {
+    background-image: url('https://i.redd.it/v8qierx6yqk41.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+body.home button {
+    background: #0078d4;
+}
+body.home button:hover {
+    background: #005a9e;
+}
+
+body.street {
+    background-image: url('http://readmspa.org/swfs/prototype/00082.swf.00-26.79.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+body.street button {
+    background: #4CAF50;
+}
+body.street button:hover {
+    background: #388E3C;
+}
+
+body.prospit {
+    background-image: url('https://i.redd.it/75xkawnsiuja1.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+body.prospit button {
+    background: #FFEB3B;
+    color: #333;
+}
+body.prospit button:hover {
+    background: #FBC02D;
+}
+
+body.dreambubble {
+    background-image: url('https://i.redd.it/yfob9bbsk98d1.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+body.dreambubble button {
+    background: #E91E63;
+}
+body.dreambubble button:hover {
+    background: #C2185B;
+}
+
+body.ending {
+    background-image: url('https://static.wikia.nocookie.net/mspaintadventures/images/e/ec/Skaia_risen.png/revision/latest?cb=20121114134448');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+body.grey-caps {
+    color: #ffffff !important;
+    filter: grayscale(1);
+}
+body.grey-caps * {
+    text-transform: uppercase !important;
+}
+body.grey-caps .start-screen,
+body.grey-caps .game,
+body.grey-caps .panel,
+body.grey-caps .output-area {
+    background: rgba(60, 60, 60, 0.95) !important;
+    border-color: #999 !important;
+}
+body.grey-caps button {
+    background: #444 !important;
+    color: #fff !important;
+}
+body.grey-caps button:hover {
+    background: #666 !important;
+}
+body.grey-caps input,
+body.grey-caps select,
+body.grey-caps textarea {
+    background: #bbb !important;
+    color: #ffffff !important;
+    border-color: #ffffff !important;
+}
+
+body.grey-caps .output-command {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+body.grey-caps .output-info {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+body.grey-caps .output-warning {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.hidden {
+    display: none;
+}
+
+h1,
+h2,
+h3 {
+    margin: 0 0 12px 0;
+}
+
+.start-screen,
+.game {
+    max-width: 1100px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid #d3dbe6;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 14px 40px rgba(31, 45, 61, 0.08);
+}
+
+.start-screen p {
+    margin: 0 0 18px 0;
+}
+
+.start-screen form,
+.command-panel {
+    display: grid;
+    gap: 12px;
+}
+
+input[type="text"],
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e0;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #0078d4;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #005a9e;
+}
+
+.start-actions {
+    margin-top: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+}
+
+.top-panel {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+}
+
+.status-panel p {
+    margin: 6px 0;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.content-grid {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1.1fr 0.9fr;
+}
+
+.panel {
+    background: #f8fafc;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    padding: 18px;
+}
+
+.output-panel {
+    grid-column: 1 / -1;
+}
+
+.output-area {
+    min-height: 240px;
+    max-height: 360px;
+    overflow-y: auto;
+    background: #fff;
+    border: 1px solid #cbd5e0;
+    border-radius: 8px;
+    padding: 14px;
+}
+
+.output-area p {
+    margin: 8px 0;
+}
+
+.output-info {
+    color: #1f4f8b;
+}
+
+.output-warning {
+    color: #9c1f27;
+}
+
+.output-command {
+    color: #2d3748;
+    font-weight: 600;
+}
+
+.history-panel ul {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.command-panel input {
+    margin-bottom: 0;
+}
+
+.command-panel button {
+    width: fit-content;
+}
+
+@media (max-width: 900px) {
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+}

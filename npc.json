@@ -1,0 +1,89 @@
+{
+    "Dad": {
+        "id": "dad",
+        "name": "Папа",
+        "location": "home",
+        "dialogues": ["С днем рождения, сынок. Я тобой очень горжусь.", 
+        "Сын, ты уже стал достаточной сильным, чтобы выйти на улицу. Я так тобой горжусь!"],
+        "options": [
+            { "label": "спасибо, папа!", "reply": "Мне очень приятно. Береги себя.", "effect": { "type": "xp", "value": 5 } },
+            { "label": "а что мне надо делать?", "reply": "Проверь почту. Но для начала съешь этот торт!", "effect": {"type": "item", "value": "cake" } },
+            { "label": "пока, пап!", "reply": "Удачи, сын. Я в тебя верю." }
+        ],
+        "isFrienly": true,
+        "talked": false,
+        "questCompleted": false
+    },
+    "Dave": {
+        "id": "Dave",
+        "name": "Дейв",
+        "location": "dreambubble",
+        "dialogues": ["прив чел как дела", 
+        "хош заценить мои новые рифмы", 
+        "йо рэперок у меня большой поток"],
+        "options": [
+            { "label": "че у тебя нового?", "reply": "да так занимаюсь там всяким вот например недавно сделал сборник своих цитат довольно круто тебе стоит как-нибудь заценить", "effect": { "type": "xp", "value": 8 } },
+            { "label": "чел пошел в жопу!", "reply": "не круто", "effect": { "type": "friendliness", "value": -5 } }
+        ],
+        "quest": {
+            "description": "катана",
+            "itemRequired": "sword",
+            "offerText": "катана чел мне она очень нужна принеси за доброе слово спасибо пожалуйста",
+            "acceptReply": "спасибо",
+            "declineReply": "лан",
+            "completeReply": "ты крут",
+            "reward": { "xp": 20, "item": "potion" }
+        },
+        "isFrienly": true,
+        "talked": false,
+        "questAccepted": false,
+        "questCompleted": false
+    },
+    "Rose": {
+        "id": "Rose",
+        "name": "Роуз",
+        "location": "dreambubble",
+        "dialogues": ["Здравствуй.", 
+        "Надеюсь, в этот замечательный день, ты сумел выйти на улицу и потрогать траву, мой замечательный друг."],
+        "options": [
+            { "label": "привет, роуз! не ожидал тебя здесь встретить хехе", "reply": "Я тоже. Ты редко посещаешь пузыри, приятно иногда встретиться.", "effect": { "type": "xp", "value": 5 } },
+            { "label": "расскажи где мы", "reply": "В последее время, тут довольно опасно. Пожалуйста, будь осторожен.", "effect": { "type": "friendliness", "value": 1 } }
+        ],
+        "quest": {
+            "description": "Победи Лорда Инглиша.",
+            "enemyRequired": "lordEnglish",
+            "offerText": "Ты единственный, кто на это способен.",
+            "acceptReply": "Спасибо. Я в тебя верю.",
+            "declineReply": "Понимаю. Может позже.",
+            "completeReply": "Молодец, я знала, что у тебя получится.",
+            "reward": { "xp": 30, "item": "potion" }
+        },
+        "isFrienly": true,
+        "talked": false,
+        "questAccepted": false,
+        "questCompleted": false
+    },
+    "Jade": {
+        "id": "Jade",
+        "name": "Джейд",
+        "location": "prospit",
+        "dialogues": ["привет братан как дела!!! лол хехехе", "господи, мы так давно не виделись!!!"],
+        "options": [
+            { "label": "о джейд привет, пойдем погуляем?", "reply": "я непротив!!! но давай в следующий раз у меня есть дела", "effect": { "type": "xp", "value": 7 } },
+            { "label": "ты меня бесишь", "reply": "что??? это очень противно с твоей стороны!!!", "effect": { "type": "friendliness", "value": -10 } }
+        ],
+        "quest": {
+            "description": "принеси копье!!!",
+            "itemRequired": "spear",
+            "offerText": "я недавно видела очень страшную рыбеху но у нее такое крутое копье!!! принеси",
+            "acceptReply": "спасибо!!!",
+            "declineReply": "ну ладно",
+            "completeReply": "ты лучший!!!",
+            "reward": { "xp": 25, "item": "potion" }
+        },
+        "isFrienly": true,
+        "talked": false,
+        "questAccepted": false,
+        "questCompleted": false
+    }
+}
